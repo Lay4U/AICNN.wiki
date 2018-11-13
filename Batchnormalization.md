@@ -1,0 +1,1 @@
+https://www.google.co.kr/amp/s/shuuki4.wordpress.com/2016/01/13/batch-normalization-설명-및-구현/amp/
